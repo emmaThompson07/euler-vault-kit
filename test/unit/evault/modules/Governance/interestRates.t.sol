@@ -4,7 +4,7 @@ pragma solidity ^0.8.0;
 
 import "../../EVaultTestBase.t.sol";
 
-contract GovernanceTest is EVaultTestBase {
+contract Governance_InterestRates is EVaultTestBase {
     using TypesLib for uint256;
 
     address depositor;
